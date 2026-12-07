@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Single-cell genetics of ageing biomarkers in immune lineages: telomere length, epigenetic clocks and drug targets"
+authors:
+  - family-names: Chen
+    given-names: Hanghang
+    orcid: "https://orcid.org/0000-0002-0727-0201"
+  - family-names: Ren
+    given-names: Yilin
+  - family-names: Wu
+    given-names: Bing
+  - family-names: Cheng
+    given-names: Xufeng
+version: "1.0.0"
+date-released: "2026-12-07"
+license: MIT
