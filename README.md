@@ -84,6 +84,11 @@ for accessions.
 - Figures are rendered with `cairo_pdf` at the millimetre box each panel occupies in the
   final figure, so text stays editable in Illustrator.
 
+## Archived release
+
+Zenodo DOI (concept, always latest): https://doi.org/10.5281/zenodo.24941241
+Zenodo DOI (v1.0.0): https://doi.org/10.5281/zenodo.24941242
+
 ## Licence
 
 MIT. See `LICENSE`.

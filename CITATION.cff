@@ -1,16 +1,46 @@
 cff-version: 1.2.0
-message: "If you use this code, please cite the associated manuscript."
-title: "Single-cell genetics of ageing biomarkers in immune lineages: telomere length, epigenetic clocks and drug targets"
-authors:
-  - family-names: Chen
-    given-names: Hanghang
-    orcid: "https://orcid.org/0000-0002-0727-0201"
-  - family-names: Ren
-    given-names: Yilin
-  - family-names: Wu
-    given-names: Bing
-  - family-names: Cheng
-    given-names: Xufeng
-version: "1.0.0"
+message: "If you use this software, please cite both the software and the accompanying paper."
+title: "Analysis code for: Single-cell genetics of ageing biomarkers in immune lineages"
+abstract: >-
+  Scripts reproducing every reported number and figure in the manuscript on
+  cell-state-resolved genetic analysis of ageing biomarkers in immune lineages.
+  Covers cell-type-specific cis-Mendelian randomization across 28 immune cell
+  types, colocalization with a prior-sensitivity ladder and a positive control,
+  Roadmap chromatin-state annotation, scDRS projection with a Kitagawa
+  decomposition, and a two-gate drug-unlock criterion with a phenome-wide
+  safety screen.
+type: software
+version: 1.0.0
 date-released: "2026-12-07"
 license: MIT
+repository-code: "https://github.com/hanghang20220428/immune-ageing-cellstate"
+url: "https://github.com/hanghang20220428/immune-ageing-cellstate"
+keywords:
+  - single-cell eQTL
+  - Mendelian randomization
+  - colocalization
+  - scDRS
+  - telomere length
+  - immune ageing
+  - drug repurposing
+authors:
+  - family-names: "Chen"
+    given-names: "Hanghang"
+    affiliation: "The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+    orcid: "https://orcid.org/0000-0002-0727-0201"
+  - family-names: "Ren"
+    given-names: "Yilin"
+    affiliation: "The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+  - family-names: "Wu"
+    given-names: "Bing"
+    affiliation: "The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+  - family-names: "Cheng"
+    given-names: "Xufeng"
+    affiliation: "The First Affiliated Hospital of Henan University of Chinese Medicine, Zhengzhou, China"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24941242"
+    description: "Version-specific DOI (v1.0.0)"
+  - type: doi
+    value: "10.5281/zenodo.24941241"
+    description: "Concept DOI (latest version)"
